@@ -1,0 +1,310 @@
+@font-face {
+    font-family: "Apple";
+    src: url(Inter-VariableFont_opsz\,wght.ttf);
+}
+@font-face {
+    font-family: "Google";
+    src: url(GoogleSansFlex_9pt-Thin.ttf);
+}
+img{
+    width: 50px;
+    height: auto;
+}
+#navigation{
+    position: fixed;
+    width: 30%;
+    background-color: black;
+    height: 100dvh;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    width: min(320px, 60%);
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+
+}
+.open{
+    animation: sidebar 1s cubic-bezier(0.19, 1, 0.22, 1);
+    left: 0;
+}
+@keyframes sidebar {
+    0%{
+        left: -320px;
+        opacity: 80%;
+    }
+    100%{
+        left: 0;
+        opacity: 100%;
+    }
+}
+@keyframes closebar {
+    0%{
+        left: 0;
+        opacity: 100%;
+    }
+    100%{
+        left: -320px;
+        opacity: 80%;
+    }
+}
+.close{
+    animation: closebar 1s cubic-bezier(0.19, 1, 0.22, 1);
+    left: -320px;
+}
+
+#navigation li{
+    margin-left: 20px;
+    margin-top: 20px;
+    padding: 15px;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0px 2px 2px rgba(255, 255, 255, 0.196);
+}
+
+#navigation li svg{
+    fill: white;
+}
+
+*{
+    --background-color: #0A0E1A;
+    --secondary-color: #1b253e;
+    --shadow-color: rgba(255, 255, 255, 0.189);
+    --blue-color: rgb(0, 157, 255);
+}
+body{
+    background-color: var(--background-color);
+    color: white;
+    margin: 0;
+    padding: 0;
+    font-family: "Apple";
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.container{
+    box-sizing: border-box;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    width: min(480px, 100%);
+
+}
+.top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 25px;
+    height: 60px;    
+    position: sticky;
+    top: 0;
+}
+.page1, .page2, .page3{
+    margin-top: 50px;
+    transition: all 0.3s;
+}
+.top button{
+    border: 2px rgba(255, 255, 255, 0.127) solid;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(0, 0, 0);
+    box-shadow: 0px 0px 20px rgba(255, 255, 255, 0.5);
+}
+.top button svg{
+    fill: white;
+}
+.top p{
+    margin: 0%;
+    align-items: center;
+    display: flex;
+    gap: 5px;
+    font-family: "Google";
+    font-size: 0.9rem;
+}
+.top p img{
+    width: 20px;
+    height: auto;
+}
+.info{
+    margin-top: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-image: radial-gradient(circle 150px at center, rgba(255, 255, 255, 0.1) 10%, var(--background-color) 90%);
+}
+.info h2{
+    font-size: 1.3rem;
+    margin-right: auto;
+    margin-left: 15px;
+    font-weight: 500;
+}
+.info img{
+    width: 150px;
+    height: auto;
+    margin-top: 20px;
+}
+.info p{
+    font-family: "Google";
+    font-size: 0.85rem;
+
+}
+.info h1{
+    margin: 5px;
+    font-weight: 900;
+    font-size: 3.2rem;
+}
+.other{
+    display: flex;
+    gap: 8%;
+    margin: 45px 8%;
+}
+.other .box{
+    flex: 1 1 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--secondary-color);
+    border-radius: 1rem;
+    border: 1px rgba(0, 0, 0, 0.134);
+}
+.other .box img{
+    margin-top: 10px;
+    width: 40px;
+    height: auto;
+}
+.other .box h4{
+    margin-top: 1rem;
+    margin-bottom: 5px;
+    font-family: "Google";
+    font-size: 0.8rem;
+}
+.other .box p{
+    margin: 0;
+    font-size: 0.65rem;
+    padding-bottom: 12px;
+    color: rgba(255, 255, 255, 0.408);
+
+}
+.search form{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+
+}
+.search{
+    display: flex;
+    justify-content: center;
+}
+form p{
+    display: none;
+    position: absolute;
+    background-color:rgb(0, 102, 255);
+    font-size: 0.75rem;
+    padding: 2px 20px;
+    font-family: "Google";
+    bottom: 85%;
+    border-radius: 50px;
+    border: 1px solid rgba(255, 255, 255, 0.137);
+    animation: popUp 3s cubic-bezier(0.19, 1, 0.22, 1);
+}
+@keyframes popUp {
+    0%{
+        width: 0%;
+        bottom: 40%;
+        opacity: 10%;
+    }
+    30%{
+        width: 20%;
+        bottom: 85%;
+        opacity: 100%;
+    }
+    100%{
+        width: 20%;
+        bottom: 85%;
+        opacity: 100%;
+    }
+
+}
+
+
+.search input{
+    padding: 10px;
+    border-radius: 1000px;
+    border: none;
+    width: 300px;
+    background-color: var(--secondary-color);
+    caret-color: var(--blue-color);
+    color: white;
+    font-size: 16px;
+}
+.search input:focus{
+    outline: none;
+}
+.search button{
+    position: absolute;
+    right: 0;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: none;
+    font-size: 20px;
+    background-color: var(--blue-color);
+    box-shadow: 0px 0px 5px rgb(0, 213, 255);
+    cursor: pointer;
+}
+.search button:active{
+    background-color: #0040ff;
+}
+.search button svg{
+    fill: white;
+}
+.page2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.page2 img{
+    width: 200px;
+    height: auto;
+    margin-top: 50px;
+    margin-bottom: 35px;
+}
+.page2 p{
+    font-family: "Google";
+    margin: 0px 50px;
+    margin-bottom: 35px;
+    color: rgba(255, 255, 255, 0.493);
+    font-size: 0.8rem;
+    
+}
+.page3{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.page3 img{
+    width: 180px;
+    height: auto;
+    margin-top: 50px;
+    margin-bottom: 35px;
+}
+.page3 p{
+    font-family: "Google";
+    margin: 0px 50px;
+    margin-bottom: 35px;
+    color: rgba(251, 1, 1, 0.615);
+    font-size: 0.8rem;
+    
+}
+
+
