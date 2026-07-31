@@ -23,12 +23,17 @@ const world = {
     "hawassa":{ lat: 7.0500, lon: 38.4667 },
     "adama":{ lat: 8.5500, lon: 39.2667 },
     "dire dawa":{ lat: 9.5833, lon: 41.8667 },
-    "bahir dar":{ lat: 11.5850, lon: 37.3900 }
+    "bahir dar":{ lat: 11.5850, lon: 37.3900 },
+    "mekelle": { lat: 13.4967, lon: 39.4753 },
+    "gondar": { lat: 12.6030, lon: 37.4521 },
+    "jimma": { lat: 7.6736, lon: 36.8344 },
+    "harar": { lat: 9.3149, lon: 42.1167 },
+    "dessie": { lat: 11.1333, lon: 39.6333 }
 }
 weatherForm.addEventListener("submit" , async event => {
     event.preventDefault()
     animation.style.display = "block"
-    const myCity = cityInput.value.toLowerCase()
+    const myCity = cityInput.value.toLowerCase().trim()
     
     if(world[myCity]){
         const lat = world[myCity].lat
